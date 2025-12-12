@@ -1,0 +1,100 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/../includes/config.php';
+
+header('Cache-Control: no-store');
+
+// Ambil slug
+$slug = isset($_GET['slug']) ? strtolower(trim((string)$_GET['slug'])) : '';
+if ($slug === '' || !preg_match('/^[a-z0-9\-]{3,64}$/', $slug)) {
+  http_response_code(400); exit('Invalid slug');
+}
+
+// Helper
+function hasCol(PDO $db, string $table, string $col): bool {
+  try { $q=$db->prepare("SHOW COLUMNS FROM {$table} LIKE ?"); $q->execute([$col]); return (bool)$q->fetchColumn(); }
+  catch (Throwable $e) { return false; }
+}
+function ics_escape(string $s): string {
+  // escape \ ; , and newlines per RFC5545
+  $s = str_replace('\\', '\\\\', $s);
+  $s = str_replace(';',  '\\;',  $s);
+  $s = str_replace(',',  '\\,',  $s);
+  $s = preg_replace("/\r\n|\r|\n/", "\\n", $s);
+  return $s;
+}
+function dtstamp_utc(): string {
+  return gmdate('Ymd\THis\Z');
+}
+function date_ics(?string $d): ?string {
+  if (!$d) return null;
+  $ts = strtotime($d);
+  if ($ts === false) return null;
+  return gmdate('Ymd', $ts); // all-day date (floating)
+}
+
+// Ambil user by slug
+$u = null;
+try {
+  $cols = ['id']; // minimal
+  $st = $conn->prepare('SELECT id FROM users WHERE share_slug = :slug LIMIT 1');
+  $st->execute([':slug'=>$slug]);
+  $u = $st->fetch(PDO::FETCH_ASSOC) ?: null;
+} catch (Throwable $e) { error_log('[agenda.ics] user: '.$e->getMessage()); }
+if (!$u) { http_response_code(404); exit('User not found'); }
+$userId = (int)$u['id'];
+
+// Ambil agenda user
+$rows = [];
+try {
+  $st = $conn->prepare('SELECT id, title, date_start, date_end, location, description, created_at
+                        FROM agendas
+                        WHERE user_id = :u
+                        ORDER BY COALESCE(date_start, created_at) ASC
+                        LIMIT 1000');
+  $st->execute([':u'=>$userId]);
+  $rows = $st->fetchAll(PDO::FETCH_ASSOC) ?: [];
+} catch (Throwable $e) {
+  error_log('[agenda.ics] agendas: '.$e->getMessage());
+}
+
+// Render ICS
+$site = $_SERVER['HTTP_HOST'] ?? 'citradesa.local';
+$ts   = dtstamp_utc();
+$prodId = '-//CitraDesa//Agenda Publik//ID';
+
+header('Content-Type: text/calendar; charset=utf-8');
+header('Content-Disposition: inline; filename="agenda-'.$slug.'.ics"');
+
+echo "BEGIN:VCALENDAR\r\n";
+echo "VERSION:2.0\r\n";
+echo "PRODID:{$prodId}\r\n";
+echo "CALSCALE:GREGORIAN\r\n";
+echo "METHOD:PUBLISH\r\n";
+
+foreach ($rows as $r) {
+  $uid = $r['id'].'@'.$site;
+  $title = ics_escape((string)$r['title']);
+  $loc   = isset($r['location'])    && $r['location']!==''    ? ics_escape((string)$r['location'])    : '';
+  $desc  = isset($r['description']) && $r['description']!=='' ? ics_escape((string)$r['description']) : '';
+  $ds = date_ics($r['date_start'] ?? null);
+  $de = date_ics($r['date_end']   ?? null);
+
+  // All-day event; DTEND exclusive → tambah +1 hari jika end sama dengan start
+  if ($ds && !$de) { $de = $ds; }
+  if ($ds && $de) {
+    $de_ts = strtotime($de.' +1 day'); $de = gmdate('Ymd', $de_ts);
+  }
+
+  echo "BEGIN:VEVENT\r\n";
+  echo "UID:{$uid}\r\n";
+  echo "DTSTAMP:{$ts}\r\n";
+  if ($ds) echo "DTSTART;VALUE=DATE:{$ds}\r\n";
+  if ($de) echo "DTEND;VALUE=DATE:{$de}\r\n";
+  echo "SUMMARY:{$title}\r\n";
+  if ($loc)  echo "LOCATION:{$loc}\r\n";
+  if ($desc) echo "DESCRIPTION:{$desc}\r\n";
+  echo "END:VEVENT\r\n";
+}
+
+echo "END:VCALENDAR\r\n";

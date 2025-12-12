@@ -1,0 +1,5 @@
+[08-Nov-2025 20:29:14 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'overlay_layer_ids' in 'SELECT' in /home/cikp9126/public_html/geodesa.web.id/scripts/backfill_overlays.php:9
+Stack trace:
+#0 /home/cikp9126/public_html/geodesa.web.id/scripts/backfill_overlays.php(9): PDO->query()
+#1 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/scripts/backfill_overlays.php on line 9

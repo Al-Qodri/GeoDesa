@@ -1,0 +1,17 @@
+[10-Oct-2025 15:04:45 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:04:47 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:26 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:27 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:11:53 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:11:55 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:12:46 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:12:46 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:44:36 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:44:42 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:44:42 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:00 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:01 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:01 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:01 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:02 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:02 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)

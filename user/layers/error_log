@@ -1,0 +1,50 @@
+[01-Oct-2025 17:15:59 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php:31
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php(31): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php on line 31
+[01-Oct-2025 17:16:02 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php:31
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php(31): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php on line 31
+[01-Oct-2025 17:16:07 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php:31
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php(31): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php on line 31
+[01-Oct-2025 17:27:10 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php:29
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php(29): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php on line 29
+[01-Oct-2025 17:37:50 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/view.php:15
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/view.php(15): PDO->prepare()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/view.php on line 15
+[04-Oct-2025 15:43:16 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'uploaded_at' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php:75
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php(75): PDO->prepare()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php on line 75
+[04-Oct-2025 15:43:18 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'uploaded_at' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php:75
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php(75): PDO->prepare()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/layers/index.php on line 75
+[10-Oct-2025 15:07:23 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:24 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:25 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:12:12 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:12:20 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[07-Nov-2025 14:36:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function escapeshellarg() in /home/cikp9126/public_html/geodesa.web.id/user/layers/gpkg_to_geojson.php:43
+Stack trace:
+#0 /home/cikp9126/public_html/geodesa.web.id/user/layers/gpkg_to_geojson.php(47): which()
+#1 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/user/layers/gpkg_to_geojson.php on line 43
+[07-Nov-2025 14:36:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function escapeshellarg() in /home/cikp9126/public_html/geodesa.web.id/user/layers/gpkg_to_geojson.php:43
+Stack trace:
+#0 /home/cikp9126/public_html/geodesa.web.id/user/layers/gpkg_to_geojson.php(47): which()
+#1 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/user/layers/gpkg_to_geojson.php on line 43

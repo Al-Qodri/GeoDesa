@@ -1,0 +1,11 @@
+# /uploads/geojson/.htaccess
+<IfModule mod_mime.c>
+  AddType application/geo+json .geojson
+  AddType application/json .json
+</IfModule>
+
+# Pastikan tidak ketendang ke login
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule \.geojson$ - [L]
+</IfModule>

@@ -1,0 +1,4 @@
+[10-Oct-2025 18:04:07 Asia/Jakarta] [public] users by slug: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'share_title' in 'SELECT'
+[10-Oct-2025 18:04:09 Asia/Jakarta] [public] users by slug: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'share_title' in 'SELECT'
+[10-Oct-2025 18:04:15 Asia/Jakarta] [public] users by slug: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'share_title' in 'SELECT'
+[11-Oct-2025 14:36:17 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'SELECT' (T_STRING) in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/index.php on line 81

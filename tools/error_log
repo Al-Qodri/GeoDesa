@@ -1,0 +1,50 @@
+[05-Oct-2025 10:28:56 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "@" in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php on line 9
+[05-Oct-2025 10:28:58 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "@" in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php on line 9
+[05-Oct-2025 10:29:04 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "@" in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php on line 9
+[05-Oct-2025 10:29:21 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "@" in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php on line 9
+[05-Oct-2025 10:29:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "smoke_ok_123" in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php on line 9
+[05-Oct-2025 10:29:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "smoke_ok_123" in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/smoke_tematik.php on line 9
+[10-Oct-2025 15:12:19 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:52 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:57 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:58 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:58 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:58 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:58 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:59 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:34:59 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:35:02 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:35:03 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:35:04 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:35:06 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:35:22 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:38:37 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:23 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:25 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:27 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:28 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:29 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:32 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:45 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:47 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:45:49 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:46:03 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:46:06 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:46:11 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:46:13 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[11-Oct-2025 17:05:49 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S21]: Column already exists: 1060 Duplicate column name 'area_m2' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/backfill_area.php:16
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/backfill_area.php(16): PDO->exec('ALTER TABLE pro...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/backfill_area.php on line 16
+[11-Oct-2025 17:05:51 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S21]: Column already exists: 1060 Duplicate column name 'area_m2' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/backfill_area.php:16
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/backfill_area.php(16): PDO->exec('ALTER TABLE pro...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/tools/backfill_area.php on line 16

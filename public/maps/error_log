@@ -1,0 +1,10 @@
+[08-Nov-2025 16:47:19 Asia/Jakarta] PHP Warning:  require_once(/home/cikp9126/public_html/geodesa.web.id/public/maps/../includes/config.php): Failed to open stream: No such file or directory in /home/cikp9126/public_html/geodesa.web.id/public/maps/index.php on line 8
+[08-Nov-2025 16:47:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cikp9126/public_html/geodesa.web.id/public/maps/../includes/config.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/cikp9126/public_html/geodesa.web.id/public/maps/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/public/maps/index.php on line 8
+[08-Nov-2025 16:52:45 Asia/Jakarta] PHP Warning:  require_once(/home/cikp9126/public_html/geodesa.web.id/public/maps/../includes/config.php): Failed to open stream: No such file or directory in /home/cikp9126/public_html/geodesa.web.id/public/maps/index.php on line 8
+[08-Nov-2025 16:52:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cikp9126/public_html/geodesa.web.id/public/maps/../includes/config.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/cikp9126/public_html/geodesa.web.id/public/maps/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/public/maps/index.php on line 8

@@ -1,0 +1,54 @@
+[10-Oct-2025 10:20:59 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_diag.php on line 121
+[10-Oct-2025 10:25:45 Asia/Jakarta] [CSRF-DEL-DIAG] ok=0 reason=missing-post-token sid=sidi9b34740rpqv68uj71ldmuv host=pemetaan.tridigitallebak.web.id referer=https://pemetaan.tridigitallebak.web.id/user/projects/index.php postTok=(empty) sessTok=2c3909f9…(64)
+[10-Oct-2025 10:31:10 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/projects/actions/delete.php on line 9
+[10-Oct-2025 10:33:19 Asia/Jakarta] PHP Parse error:  syntax error, unexpected ')' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/projects/actions/delete.php on line 55
+[10-Oct-2025 14:30:48 Asia/Jakarta] PHP Parse error:  syntax error, unexpected ')' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/projects/actions/delete.php on line 55
+[10-Oct-2025 14:40:55 Asia/Jakarta] PHP Parse error:  syntax error, unexpected ')' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/user/projects/actions/delete.php on line 56
+[10-Oct-2025 14:42:42 Asia/Jakarta] [DEL-CSRF] ok=0 reason=missing-post-token sid=sidi9b34740rpqv68uj71ldmuv host=pemetaan.tridigitallebak.web.id https=Y referer=https://pemetaan.tridigitallebak.web.id/user/projects/index.php postTok=(empty) sessTok=45bd1c03…(64)
+[10-Oct-2025 15:12:05 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:12:05 Asia/Jakarta] [DEL-CSRF] ok=0 reason=missing-post-token sid=sidi9b34740rpqv68uj71ldmuv host=pemetaan.tridigitallebak.web.id https=Y referer=https://pemetaan.tridigitallebak.web.id/user/projects/index.php postTok=(empty) sessTok=6afc00ae…(64)
+[10-Oct-2025 15:35:11 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 15:35:13 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:44:47 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:08 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:08 Asia/Jakarta] [projects/delete] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'desj1861_citradesabaru.projects' doesn't exist
+[10-Oct-2025 16:51:15 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:15 Asia/Jakarta] [projects/delete] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'desj1861_citradesabaru.projects' doesn't exist
+[10-Oct-2025 16:51:19 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:51:19 Asia/Jakarta] [projects/delete] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'desj1861_citradesabaru.projects' doesn't exist
+[10-Oct-2025 16:54:52 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:19 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:23 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:27 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:30 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:33 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:36 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:40 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:44 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:47 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:50 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:54 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:55:59 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:56:02 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:56:05 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:56:08 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[26-Oct-2025 18:54:35 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 18:55:20 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:01:52 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:18:28 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:20:04 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:20:07 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:30:40 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:30:47 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:30:47 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:30:47 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:30:47 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:30:47 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:49:02 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:49:44 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[26-Oct-2025 19:49:44 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[29-Oct-2025 16:41:12 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[29-Oct-2025 16:41:16 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[29-Oct-2025 16:49:09 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[29-Oct-2025 17:08:29 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[29-Oct-2025 17:08:29 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43

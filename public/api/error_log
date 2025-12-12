@@ -1,0 +1,44 @@
+[11-Oct-2025 21:28:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_starts_with() in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php:27
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php(61): safe_realpath('/home/desj1861/...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php on line 27
+[11-Oct-2025 21:28:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_starts_with() in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php:27
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php(61): safe_realpath('/home/desj1861/...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php on line 27
+[16-Oct-2025 11:21:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_starts_with() in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php:27
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php(61): safe_realpath('/home/desj1861/...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php on line 27
+[16-Oct-2025 21:10:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_starts_with() in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php:27
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php(61): safe_realpath('/home/desj1861/...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php on line 27
+[16-Oct-2025 21:16:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_starts_with() in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php:27
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php(61): safe_realpath('/home/desj1861/...')
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/public/api/tematik_geojson.php on line 27
+[07-Nov-2025 23:23:37 Asia/Jakarta] PHP Warning:  require_once(/home/cikp9126/public_html/geodesa.web.id/public/api/../includes/config.php): Failed to open stream: No such file or directory in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php on line 8
+[07-Nov-2025 23:23:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cikp9126/public_html/geodesa.web.id/public/api/../includes/config.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php on line 8
+[07-Nov-2025 23:23:41 Asia/Jakarta] PHP Warning:  require_once(/home/cikp9126/public_html/geodesa.web.id/public/api/../includes/config.php): Failed to open stream: No such file or directory in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php on line 8
+[07-Nov-2025 23:23:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cikp9126/public_html/geodesa.web.id/public/api/../includes/config.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php on line 8
+[07-Nov-2025 23:29:48 Asia/Jakarta] PHP Warning:  require_once(/home/cikp9126/public_html/geodesa.web.id/public/api/../includes/config.php): Failed to open stream: No such file or directory in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php on line 8
+[07-Nov-2025 23:29:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cikp9126/public_html/geodesa.web.id/public/api/../includes/config.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/cikp9126/public_html/geodesa.web.id/public/api/public_batas_desa.php on line 8
+[08-Nov-2025 20:56:38 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token ";", expecting "]" in /home/cikp9126/public_html/geodesa.web.id/public/api/public_tematik_category.php on line 33
+[08-Nov-2025 20:56:46 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token ";", expecting "]" in /home/cikp9126/public_html/geodesa.web.id/public/api/public_tematik_category.php on line 33
+[08-Nov-2025 21:03:03 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token ";", expecting "]" in /home/cikp9126/public_html/geodesa.web.id/public/api/public_tematik_category.php on line 33
+[08-Nov-2025 21:03:05 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token ";", expecting "]" in /home/cikp9126/public_html/geodesa.web.id/public/api/public_tematik_category.php on line 33

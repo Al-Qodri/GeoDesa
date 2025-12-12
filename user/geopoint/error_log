@@ -1,0 +1,6 @@
+[10-Oct-2025 15:04:51 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:18 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:20 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:07:21 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/debug/csrf_watch.php on line 64
+[10-Oct-2025 15:12:11 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)
+[10-Oct-2025 16:12:21 Asia/Jakarta] [CSRF-WATCH] BEGIN request sid=(no-session) token=(empty)

@@ -1,0 +1,73 @@
+[01-Oct-2025 11:22:57 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:29:26 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:38:19 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:42:38 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:43:06 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:43:19 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:51:28 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:54
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(54): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 54
+[01-Oct-2025 11:51:29 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:54
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(54): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 54
+[01-Oct-2025 11:51:35 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:54
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(54): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 54
+[01-Oct-2025 11:57:24 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:53
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(53): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 53
+[01-Oct-2025 11:57:25 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:53
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(53): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 53
+[01-Oct-2025 11:57:27 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:53
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(53): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 53
+[01-Oct-2025 11:57:29 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:53
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(53): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 53
+[01-Oct-2025 11:57:35 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:53
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(53): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 53
+[01-Oct-2025 11:57:48 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'SELECT' in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php:53
+Stack trace:
+#0 /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php(53): PDO->query()
+#1 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 53
+[01-Oct-2025 11:58:05 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:58:25 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 11:59:11 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 5
+[01-Oct-2025 11:59:12 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 5
+[01-Oct-2025 11:59:14 Asia/Jakarta] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 5
+[01-Oct-2025 12:48:37 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 12:49:03 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 12:52:35 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 12:52:48 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 12:52:54 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 12:52:58 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/index.php on line 25
+[01-Oct-2025 12:54:51 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php on line 33
+[01-Oct-2025 12:54:51 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php on line 50
+[01-Oct-2025 13:04:13 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php on line 33
+[01-Oct-2025 13:04:13 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php on line 50
+[01-Oct-2025 13:08:05 Asia/Jakarta] PHP Warning:  require_once(/home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/../../includes/auth.php): Failed to open stream: No such file or directory in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php on line 8
+[01-Oct-2025 13:08:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/../../includes/auth.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/admin/anggota/detail.php on line 8
+[29-Oct-2025 20:53:40 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43
+[29-Oct-2025 20:53:43 Asia/Jakarta] PHP Warning:  session_set_cookie_params(): Cannot change session cookie parameters when session is active in /home/desj1861/public_html/pemetaan.tridigitallebak.web.id/includes/config.php on line 43

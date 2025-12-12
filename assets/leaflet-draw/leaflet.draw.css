@@ -1,0 +1,97 @@
+/* ===== Leaflet.draw – Toolbar & Editing – CitraDesa fixed ===== */
+
+/* Tombol toolbar: ukuran konsisten, teks disembunyikan, pakai spritesheet lokal */
+.leaflet-draw-toolbar a {
+  display: block;
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  overflow: hidden;
+  text-indent: -9999px;
+  background-repeat: no-repeat;
+  background-image: url('/assets/leaflet-draw/images/spritesheet.svg'); /* main */
+  /* NOTE: jika ikon masih tidak pas, ubah 300px -> 270px (lihat catatan di bawah) */
+  background-size: 270px 30px; /* grid sprite (30px per ikon) */
+  background-color: #fff;
+  border: 1px solid rgba(0,0,0,.2);
+}
+.leaflet-draw-toolbar a:hover { background-color: #f5f5f5; }
+.leaflet-draw-toolbar { background: #fff; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+
+/* Samakan ukuran dengan leaflet-bar kalau ada tema lain yang override */
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+}
+
+/* Posisi ikon (urut standar) */
+.leaflet-draw-draw-polyline  { background-position:    0    0; }
+.leaflet-draw-draw-polygon   { background-position:  -30px  0; }
+.leaflet-draw-draw-rectangle { background-position:  -60px  0; }
+.leaflet-draw-draw-circle    { background-position:  -90px  0; }
+.leaflet-draw-draw-marker    { background-position: -120px  0; }
+.leaflet-draw-edit-edit      { background-position: -150px  0; }
+.leaflet-draw-edit-remove    { background-position: -180px  0; }
+
+/* Retina (pakai 2x PNG yang kamu punya) */
+@media (-webkit-min-device-pixel-ratio:2), (min-resolution:192dpi) {
+  .leaflet-draw-toolbar a {
+    background-image: url('/assets/leaflet-draw/images/spritesheet-2x.png');
+    background-size: 300px 30px; /* tetap 300x30 agar grid 30px tetap sama */
+  }
+}
+
+/* ===== Editing handles (vertex/marker) + guide dashes – bikin drawing nyaman ===== */
+
+/* titik vertex saat menggambar/mengedit (DivIcon) */
+.leaflet-div-icon {
+  background: transparent;
+  border: none;
+}
+.leaflet-editing-icon {
+  width: 8px;
+  height: 8px !important;
+  margin-left: -4px;
+  margin-top: -4px;
+  border-radius: 8px;
+  border: 1px solid #000;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(0,0,0,.1);
+}
+.leaflet-touch .leaflet-editing-icon {
+  width: 10px;
+  height: 10px !important;
+  margin-left: -5px;
+  margin-top: -5px;
+}
+
+/* kursor saat pindah/resize */
+.leaflet-edit-move { cursor: move; }
+.leaflet-edit-resize { cursor: pointer; }
+
+/* garis pandu (guide) waktu drawing polyline/polygon */
+.leaflet-draw-guide-dash {
+  position: absolute;
+  width: 6px;
+  height: 0;
+  border-top: 1px dashed #333;
+  background: none;
+  opacity: 0.8;
+}
+
+/* tooltip instruksi (opsional supaya enak dibaca) */
+.leaflet-draw-tooltip {
+  position: absolute;
+  padding: 4px 6px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  white-space: nowrap;
+  color: #111;
+  box-shadow: 0 1px 3px rgba(0,0,0,.2);
+  pointer-events: none;
+  z-index: 1000;
+}
+.leaflet-draw-tooltip-subtext { color: #777; font-size: 11px; }
